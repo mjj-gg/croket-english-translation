@@ -1,0 +1,8 @@
+*.gba
+*.sav
+*.state
+build/
+__pycache__/
+tools/gfx/*.bin
+tools/gfx/*.pkl
+tools/gfx/font6.json

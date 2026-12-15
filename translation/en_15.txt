@@ -1,0 +1,52 @@
+52|As you all know, many ships/carrying Bankers are now
+51|headed for the island where the/Banker Survival finals are held!
+50|From now until your ship/reaches the island,
+49|you will all battle it out/on board your ships!!
+48|Only those who collect 500 Kinka/may land on the island!!
+47|/Everyone else.../
+46|is disqualified!
+45|And if you have questions/about the tournament,
+44|come talk to me!
+43|Click...
+42|Ahem/Ahem, ahem!
+41|Ahem, all you Bankers!/Welcome to Banker Survival!!
+40|Without warning, the Banker Survival/qualifiers are now beginning!!
+39|I repeat, the Banker Survival/qualifiers are now beginning!!
+38|Banker Survival./
+37|Win it and get a bank full of Kinka!/The dream tournament of Bankers!
+36|On one ship crossing the great sea/an adventure is about to begin!!
+35|%s/was stolen.
+34|Really throw this away?
+33|Choose an ingredient to/throw away instead of/%s.
+32|You gave up/%s.
+31|Throw something away/to make room for %s?
+30|You can't carry/any more ingredients.
+29|Got/%s!
+28|　　No
+27|Fresh Meat
+26|Shady Meat
+25|Potato
+24|Carrot
+23|Onion
+22|Shrimp
+21|Squid
+20|Konnyaku
+19|Fish Bones
+18|Odd Veggie
+17|Soft Serve
+16|Cookie
+15|Daifuku
+14|Dango
+13|Durian
+12|Scorpion
+11|Snail
+10|Baguette
+9|Best Roux
+8|Scary Roux
+7|Curry Roux
+6|White Roux
+5|Red Roux
+3|　Keep going
+2|　Switch Banker
+1|/Next time, let's battle/in Versus Mode!!
+0|/Heh heh, you're/pretty good yourself!
